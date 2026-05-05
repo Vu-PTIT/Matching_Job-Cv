@@ -1,0 +1,59 @@
+Le Hoang Nam
+namlh.data@gmail.com
+linkedin.com/in/namlh-data
+Profile
++84 345 678 910
+github.com/hoangnam_data
+Data Scientist with a strong background in statistical analysis, machine learning, and data visualization. 
+Experienced in extracting actionable insights from large datasets to solve complex business problems. 
+Skilled in building predictive models and automating data pipelines in the Retail and Finance industries.
+
+Specializations
+Data Science: Predictive Modeling, Statistical Testing, Clustering
+Data Engineering: ETL Pipelines, Data Warehousing, Web Scraping
+Business Intelligence: Dashboarding, KPI Tracking, Reporting
+
+Education
+09/2017– 05/2021
+National Economics University (NEU)
+B.S. in Data Science and Business Analysis, GPA: 3.6/4.0
+
+WorkExperience
+Data Scientist
+Vingroup (VinBigData)
+Developing AI-driven solutions for retail optimization and customer behavior analysis.
+• Project: Customer Churn Prediction (Finished)
+Jan 2023– Present
+– Engineered 100+ features from transaction and engagement data using PySpark.
+– Built and deployed an XGBoost model to identify at-risk customers.
+– Developed an automated dashboard to track model performance and churn trends.
+Result: Reduced churn rate by 15% through targeted retention campaigns based on model insights.
+
+Data Analyst
+Shopee Vietnam
+Aug 2021– Dec 2022
+– Conducted deep-dive analyses on user behavior and campaign effectiveness for the Marketing team.
+– Optimized SQL queries to improve the performance of internal reporting systems.
+– Created interactive dashboards using Tableau and Power BI to visualize key metrics.
+– Collaborated with the product team to design A/B tests for app feature updates.
+Result: Identified a bottleneck in the checkout process, leading to a 10% increase in conversion rate after optimization.
+
+Skills
+Programming
+Data Tools
+Databases
+Visualization
+Python (Pandas, Scikit-learn) • R • SQL
+Spark • Airflow • Hadoop
+MySQL • PostgreSQL • BigQuery
+Tableau • Power BI • Matplotlib • Seaborn
+
+Certifications and Awards
+Certifications
+11/2023
+04/2022
+Awards
+06/2021
+Google Data Analytics Professional Certificate
+Databricks Certified Data Engineer Associate
+NEU Outstanding Student Award - Data Science Major

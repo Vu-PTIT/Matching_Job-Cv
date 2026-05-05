@@ -1,0 +1,59 @@
+Tran Minh Hoang
+hoangtm.dev@gmail.com
+linkedin.com/in/hoangtm-dev
+Profile
++84 987 654 321
+github.com/hoangtm-java
+Senior Backend Developer with 5+ years of experience in designing and implementing scalable enterprise 
+applications. Strong expertise in Java/Spring Boot ecosystem, microservices architecture, and cloud-native 
+development. Passionate about writing clean, maintainable code and optimizing system performance.
+
+Technical Focus
+Backend Development: Microservices, RESTful API, Event-driven architecture
+Database Systems: PostgreSQL, Redis, Elasticsearch
+Cloud & DevOps: Docker, Kubernetes, Jenkins, AWS
+
+Education
+09/2015– 05/2019
+Hanoi University of Science and Technology (HUST)
+B.Eng. in Software Engineering, GPA: 3.4/4.0
+
+WorkExperience
+Senior Java Developer
+Techcombank (Digital Transformation Center)
+Developing high-performance backend services for the Retail Banking platform.
+• Project: Core Banking API Migration (On-going)
+Jan 2022– Present
+– Migrated legacy monolithic services to Spring Boot microservices with Spring Cloud.
+– Implemented distributed caching strategies using Redis to reduce DB load by 40%.
+– Designed and optimized SQL queries and database schemas for high-concurrency transactions.
+Result: Improved system availability to 99.99% and reduced transaction latency by 30%.
+
+Backend Developer
+FPT Software
+Jul 2019– Dec 2021
+– Worked on various outsourcing projects for international clients in the Fintech and Logistics sectors.
+– Developed backend modules using Java 8/11, Spring Framework, and Hibernate.
+– Participated in the full software development life cycle (SDLC) using Agile/Scrum methodologies.
+– Collaborated with QA teams to implement automated unit and integration tests (JUnit, Mockito).
+Result: Successfully delivered 5 major project releases ahead of schedule.
+
+Skills
+Programming
+Frameworks
+Databases
+Tools
+Java • Python • SQL • Bash
+Spring Boot • Spring Security • Spring Cloud • Hibernate
+PostgreSQL • MySQL • MongoDB • Redis
+Maven • Docker • Git • Jira
+
+Certifications and Awards
+Certifications
+08/2023
+03/2021
+Awards
+12/2020
+AWS Certified Solutions Architect – Associate
+Oracle Certified Professional: Java SE 11 Developer
+FPT Software - Excellent Performer Award

@@ -1,0 +1,78 @@
+Dang Quang Dung
+dungdq@ptit.edu.vn
+linkedin.com/in/dungdq
+Profile
++84 869 040 236
+github.com/dungdungptit
+AI Researcher at PTIT specializing in Machine Learning, Data Mining, and Natural Language Processing and infor
+mation retrieval systems, with experience building data-driven AI systems for social listening, decision support, and
+intelligent assistants.
+Research Interests
+Machine Learning & Data Mining: Explainable AI, Data Analytics
+Natural Language Processing: Large Language Models, Information Extraction
+Intelligent Systems: Recommendation Systems, Time Series Analysis, Anomaly Detection
+Education
+07/2024– Present
+08/2024– 02/2025
+09/2019– 05/2024
+Posts and Telecommunications Institute of Technology (PTIT)
+M.Sc. in Computer Science (Expected: Jul 2026)
+Centre for Development of Advanced Computing (C-DAC), India
+Diploma in Big Data Analytics (DBDA), Grade: A
+Posts and Telecommunications Institute of Technology (PTIT)
+B.Eng. in Information Technology, GPA: 3.31/4.0
+WorkExperience
+AI Researcher
+Research Institute of Posts and Telecommunications (RIPT)– PTIT
+Conduct R&D projects and research activities at Data Governance Laboratory, RIPT.
+• Project: Smart Information Retrieval and Visualization (On-going)
+Feb 2023– Present– Develop Text-To-SQL systems for SmartDashboard analytics, enabling natural question
+answering over structured databases.– Build data-driven dashboards for interactive data exploration and visualization.– Integrate machine learning and information retrieval techniques for decision-making support.
+Goal: An intelligent analytics platform enabling natural language interaction with
+enterprise databases.
+• Project: Social Listening System (Finished)– Develop a social listening platform for news monitoring using web crawling and topic
+modeling.– Implement sentiment analysis and topic clustering algorithms for large-scale social media
+data.
+– Design analytics dashboards for keyword statistics, topic trends, and public sentiment
+monitoring.
+Result: The system supported large-scale monitoring of public opinion and social media
+discussions.
+• Project: Chatbot for University Admissions (Finished)– Develop advanced chatbot systems using RAG pipelines and LLM agent architectures.– Fine-tune open-source LLMs using parameter-efficient methods for domain-specific Q&A.– Design local voice assistants integrating speech recognition, LLM reasoning, and speech
+synthesis.
+Result: The system improved accessibility of university admission information through
+automated conversational support.
+Publications & Scientific research achievements
+Publications
+1.
+2.
+3.
+Q.-D. Dang, L.-H. Phan, V.-T. Bui, D.-D. Nguyen, C. M. H. Nguyen, T.-G. Nguyen, and V.-T. Vu,
+“Leveraging in-context adversarial augmentation for improved natural language inference
+performance,” in 2025 RIVF International Conference on Computing and Communication Technologies
+(RIVF), 2025, pp. 161–166.
+L.-H. Phan, C. M. H. Nguyen, D.-D. Nguyen, Q.-D. Dang, and T.-G. Nguyen, “A dual-path approach
+for time series anomaly detection in building environmental sensors,” in Proceedings of the 14th
+International Symposium on Information and Communication Technology (SoICT), 2025, pp. 1–11.
+H. T. Nguyen, Q.-D. Ngo, and Q.-D. Dang, “An intent-filtered retrieval-augmented generation
+chatbot for university admissions in Vietnam,” in 2024 International Conference on Advanced
+Technologies for Communications (ATC), 2024, pp. 928–933.
+Skills
+Programming
+AI Frameworks
+Databases
+Others
+Python • C/C++ • SQL • Linux
+PyTorch • TensorFlow • Hugging Face Transformers • LangChain • LlamaIndex •
+spaCy • BERTopic • Rasa
+MySQL • MongoDB • FAISS • Chroma • Qdrant
+FastAPI • Docker • React.js • Data Structures & Algorithms
+Certifications and Awards
+Certifications
+03/2026
+11/2021
+Awards
+09/2025
+Toeic 740- IIG VietNam.
+APPLICATIONS OFALGORITHM-PTIT&SamsungElectronics Vietnam Company.
+Viettel ResearchExcellenceScholarship(VRES)-ViettelGroupandPostsandTelecom
+munications Institute of Technology.

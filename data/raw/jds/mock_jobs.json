@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "title": "Senior Python Developer",
+        "content": "Tuyển dụng Lập trình viên Python Senior. Yêu cầu 5 năm kinh nghiệm. Kỹ năng: Python, FastAPI, SQL, Docker, AWS. Có hiểu biết về CI/CD."
+    },
+    {
+        "id": 2,
+        "title": "Java Backend Engineer",
+        "content": "Chúng tôi cần tìm kỹ sư Java Backend. Sử dụng Spring Boot, JPA, Hibernate. Kinh nghiệm làm việc với MySQL và Kubernetes. Tiếng Anh đọc hiểu tài liệu."
+    },
+    {
+        "id": 3,
+        "title": "Frontend React Developer",
+        "content": "Vị trí Frontend Developer. Yêu cầu thành thạo ReactJS, Javascript, HTML/CSS. Biết sử dụng Redux hoặc Context API. Ưu tiên ứng viên có kinh nghiệm với Tailwind CSS."
+    },
+    {
+        "id": 4,
+        "title": "Data Scientist (Intern/Junior)",
+        "content": "Tìm kiếm thực tập sinh Data Science. Yêu cầu biết Python căn bản, Pandas, Numpy. Có kiến thức về Machine Learning là một lợi thế."
+    },
+    {
+        "id": 5,
+        "title": "[HN] SENIOR PYTHON DEVELOPER - THU NHẬP LÊN ĐẾN 50 TRIỆU + THƯỞNG QUÝ",
+        "content": "Chào các anh em đồng môn! Bạn đang cảm thấy nhàm chán với công việc hiện tại? Bạn muốn tìm kiếm một 'bến đỗ' mà ở đó tài năng của bạn được công nhận xứng đáng? Công ty ABC chúng tôi đang mở cửa chào đón những siêu chiến binh Python gia nhập đại gia đình. \n\n**MÔ TẢ CÔNG VIỆC (What you'll do):**\n- Trực tiếp tham gia thiết kế kiến trúc hệ thống backend cực kỳ 'khủng', xử lý lưu lượng truy cập lớn (high traffic).\n- Sử dụng ngôn ngữ Python thần thánh cùng các framework hiện đại như FastAPI, Django để build app.\n- Tối ưu hóa database, đảm bảo hệ thống chạy mượt như lụa, không bao giờ 'lên đĩa' (die server).\n- Làm việc cùng team Product để đưa ra các tính năng mới độc đáo, đánh bại đối thủ cạnh tranh.\n- Hướng dẫn, dẫn dắt các bạn Junior đi lên (Mentor). Đừng lo, các bạn ấy rất ngoan và ham học.\n\n**YÊU CẦU CÔNG VIỆC (What you'll need):**\n- Ít nhất 4-5 năm kinh nghiệm mài đao với Python. Nếu bạn ít hơn một chút nhưng thấy mình 'đủ trình' thì cứ mạnh dạn ứng tuyển nhé!\n- Hiểu sâu về cấu trúc dữ liệu và giải thuật (không cần phải là thánh nhưng cũng đừng để hổng kiến thức cơ bản).\n- Thành thạo Docker, Kubernetes là một điểm cộng cực lớn (không biết thì vào đây mình đào tạo, nhưng biết rồi thì lương sẽ cao hơn).\n- Có tư duy logic tốt, khả năng fix bug nhanh như chớp.\n- Tiếng Anh đọc hiểu tài liệu chuyên môn. Nếu giao tiếp được thì càng tốt, sếp mình thỉnh thoảng thích nói chuyện bằng tiếng Anh.\n- Không ngại khó, không ngại khổ, có tinh thần 'xông pha hiến máu' cho dự án vào những giai đoạn nước rút.\n\n**QUYỀN LỢI (Why you'll love us):**\n- Lương net cực cao, deal theo năng lực (up to 50M). Không nợ lương, không chậm lương dù chỉ 1 ngày.\n- Tháng lương thứ 13, 14, 15 tùy theo tình hình kinh doanh (năm ngoái vừa phát 16 tháng xong).\n- Teambuilding 2 lần/năm (du lịch trong hoặc ngoài nước). \n- Văn phòng cực chill với đồ ăn nhẹ, trà sữa, cafe miễn phí phục vụ tận răng.\n- Môi trường làm việc trẻ trung, năng động, không có drama, chỉ có tình anh em đồng chí.\n- Được cấp Macbook Pro đời mới nhất để code cho mượt.\n\n**ĐỊA ĐIỂM & THỜI GIAN LÀM VIỆC:**\n- Địa điểm: Tòa nhà Capital, Quận Cầu Giấy, Hà Nội.\n- Thời gian: Thứ 2 - Thứ 6 (8h30 - 17h30). Nghỉ T7, CN để đi chơi với người yêu.\n\nCòn chần chờ gì nữa mà không gửi CV về địa chỉ: tuyendung@abc-tech.vn. Chúng mình chờ bạn!"
+    },
+    {
+        "id": 6,
+        "title": "Tuyển dụng GẤP AI Engineer (Nlp/Computer Vision) - Làm việc tại Quận 1, HCM",
+        "content": "Cơ hội vàng cho các bạn đam mê AI/Machine Learning đây! Team AI của tập đoàn XYZ đang cần tìm thêm đồng đội để thực hiện các dự án đình đám về xử lý ngôn ngữ tự nhiên (NLP) và nhận dạng hình ảnh. \n\n**Công việc chính:**\n+ Nghiên cứu và triển khai các mô hình Transformer, BERT, GPT... để làm chatbot thông minh.\n+ Xử lý và làm sạch bộ dữ liệu khổng lồ (data cleaning là một phần không thể thiếu đâu nhé).\n+ Triển khai mô hình lên production sử dụng Flask/FastAPI.\n+ Theo dõi hiệu suất mô hình và tinh chỉnh thường xuyên.\n\n**Bạn cần gì?**\n- Tốt nghiệp đại học chuyên ngành IT, Toán tin hoặc các ngành liên quan. \n- Nắm vững kiến thức về Machine Learning, Deep Learning.\n- Code Python như thở. Biết sử dụng Pytorch hoặc TensorFlow.\n- Ưu tiên các bạn có giải thưởng thi thố quốc tế hoặc có paper xịn.\n- Tính cách cẩn thận, tỉ mỉ vì làm data mà ẩu là hỏng hết bánh kẹo.\n\n**Tại sao nên về với đội của mình?**\n- Được làm việc với những 'quái vật' trong làng AI, học hỏi được cực nhiều điều mới.\n- Chế độ bảo hiểm cao cấp, khám sức khỏe định kỳ ở bệnh viện quốc tế.\n- Lương thưởng cạnh tranh, không giới hạn theo đóng góp của bạn.\n- Có cơ hội đi onsite tại các chi nhánh ở nước ngoài (Mỹ, Nhật).\n\nNộp hồ sơ ngay để nhận lịch phỏng vấn sớm nhất!"
+    }
+]
